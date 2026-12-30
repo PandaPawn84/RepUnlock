@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode builds and personal settings
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.ipa
+*.dSYM.zip
+
+# Signing files and keys: never commit these
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+
+# Workout recordings from a phone
+*.jsonl
